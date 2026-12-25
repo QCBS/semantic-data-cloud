@@ -5398,6 +5398,7 @@ dwc:OrganismReference rdf:type owl:Class ;
 
 ###  http://rs.tdwg.org/dwc/terms/OrganismRelationship
 dwc:OrganismRelationship rdf:type owl:Class ;
+                         rdfs:subClassOf dwc:ResourceRelationship ;
                          rdfs:label "Organism Relationship" ;
                          skos:definition "A dwc:ResourceRelationship of one dwc:Organism to another dwc:Organism." ;
                          skos:example "an instance of a dwc:Organism is the mother of another instance of a dwc:Organism" .
