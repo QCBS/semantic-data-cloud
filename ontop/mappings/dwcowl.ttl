@@ -3762,7 +3762,8 @@ dwc:scientificNameID rdf:type owl:DatatypeProperty ;
 ###  http://rs.tdwg.org/dwc/terms/sequence
 dwc:sequence rdf:type owl:DatatypeProperty ;
              rdfs:label "Sequence" ;
-             skos:definition "A string representing nucleotide base pairs." .
+             skos:definition "A string representing nucleotide base pairs." ;
+             skos:example "TCTATCCTCAATTATAGGTCATAATTCACCATCAG" .
 
 
 ###  http://rs.tdwg.org/dwc/terms/sex
